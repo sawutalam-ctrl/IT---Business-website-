@@ -3,7 +3,89 @@ IT-services-platform
 
 
 ---
+.card {
+  position: relative;
+  overflow: hidden;
+}
 
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+.card a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.card h3, .card p {
+  transition: color 0.3s ease;
+}
+
+.card:hover h3, .card:hover p {
+  color: #0d47a1;
+}
+
+<!-- Trigger -->
+<div class="card" onclick="openModal('project1')">
+  <img src="images/project1.jpg" alt="Web Development Project">
+  <h3>Government Portal</h3>
+  <p>A secure, scalable web platform for government services.</p>
+</div>
+
+<!-- Modal -->
+<div id="project1" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal('project1')">&times;</span>
+    <h2>Government Portal</h2>
+    <p>Detailed description of the project, technologies used, and outcomes.</p>
+    <img src="images/project1-detail.jpg" alt="Detailed Screenshot">
+  </div>
+</div>
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  left: 0; top: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.7);
+}
+
+.modal-content {
+  background: white;
+  margin: 10% auto;
+  padding: 2rem;
+  width: 80%;
+  max-width: 600px;
+  border-radius: 8px;
+}
+
+.close {
+  float: right;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+<script>
+function openModal(id) {
+  document.getElementById(id).style.display = 'block';
+}
+function closeModal(id) {
+  document.getElementById(id).style.display = 'none';
+}
+</script>
+<div class="card">
+  <a href="project1.html">
+    <img src="images/project1.jpg" alt="Web Development Project">
+    <h3>Government Portal</h3>
+    <p>A secure, scalable web platform for government services.</p>
+  </a>
+</div>
 `html
 <header>
   <nav class="navbar">
