@@ -1,11 +1,9 @@
 # IT---Business-website-
 IT-services-platform
 
-Perfect, let’s build your homepage step by step. I’ll give you ready-to-paste HTML/CSS snippets for each section so you can drop them into your Visual Studio Code project and immediately see progress.
 
 ---
 
-1. Navigation Bar
 `html
 <header>
   <nav class="navbar">
@@ -23,7 +21,6 @@ Perfect, let’s build your homepage step by step. I’ll give you ready-to-past
 
 ---
 
-2. Hero Section
 `html
 <section id="hero" class="hero">
   <div class="hero-content">
@@ -36,7 +33,7 @@ Perfect, let’s build your homepage step by step. I’ll give you ready-to-past
 
 ---
 
-3. Portfolio Grid
+
 `html
 <section id="portfolio" class="portfolio">
   <h2>Our Portfolio</h2>
@@ -51,7 +48,7 @@ Perfect, let’s build your homepage step by step. I’ll give you ready-to-past
 
 ---
 
-4. Testimonials
+
 `html
 <section id="testimonials" class="testimonials">
   <h2>What Clients Say</h2>
@@ -68,11 +65,10 @@ Perfect, let’s build your homepage step by step. I’ll give you ready-to-past
 
 ---
 
-5. Footer
 `html
 <footer>
   <p>&copy; 2026 Mala Holding. All rights reserved.</p>
-  <p>Contact: info@malaholding.com | +27 123 456 7890</p>
+  <p>Contact: info@malaholding.com | +27623250955</p>
   <div class="social-links">
     <a href="#">LinkedIn</a> | <a href="#">Twitter</a> | <a href="#">GitHub</a>
   </div>
@@ -81,7 +77,7 @@ Perfect, let’s build your homepage step by step. I’ll give you ready-to-past
 
 ---
 
-6. Basic CSS Styling
+
 Here’s a starter CSS so everything looks clean and modern:
 
 `css
@@ -142,6 +138,32 @@ body {
   text-align: center;
 }
 
+
+<section id="portfolio" class="portfolio">
+  <h2>Our Portfolio</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="images/project1.jpg" alt="Web Development Project">
+      <h3>Government Portal</h3>
+      <p>A secure, scalable web platform for government services, built with modern frameworks and responsive design.</p>
+    </div>
+    <div class="card">
+      <img src="images/project2.jpg" alt="School Management System">
+      <h3>School Management System</h3>
+      <p>Cloud-based solution for managing student records, attendance, and communication between staff and parents.</p>
+    </div>
+    <div class="card">
+      <img src="images/project3.jpg" alt="Corporate Website">
+      <h3>Corporate Website</h3>
+      <p>Professional branding and IT consulting site with optimized performance and user-friendly navigation.</p>
+    </div>
+    <div class="card">
+      <img src="images/project4.jpg" alt="Mobile App">
+      <h3>Mobile App Integration</h3>
+      <p>Cross-platform mobile app integrated with backend APIs, offering seamless user experience and scalability.</p>
+    </div>
+  </div>
+</section>
 .testimonials {
   background: #eee;
   padding: 2rem;
@@ -155,9 +177,3 @@ footer {
 {
 
 
-
-
-
- Once you paste these sections into your project, you’ll see a complete homepage skeleton with navigation, hero, portfolio, testimonials, and footer. From here, we can refine colors, add your hero image, and replace placeholders with real content.
-
-Would you like me to expand the portfolio cards with images and descriptions next, so they showcase your IT projects more vividly?
